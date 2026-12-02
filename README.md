@@ -64,7 +64,3 @@ Status aceitos: `ABERTA`, `EM_ANDAMENTO`, `CONCLUIDA`. Prioridades: `BAIXA`, `ME
 Com o backend em execução, abra `http://localhost:8081/swagger-ui/index.html` no navegador para acessar e testar a documentação interativa da API. Para testar rotas protegidas, faça login ou cadastro, copie o JWT retornado e use o botão **Authorize** na interface Swagger.
 
 Os endpoints de cadastro e login retornam o JWT diretamente; os dados do usuário autenticado são consultados em `/api/auth/me`.
-
-## Demonstração
-
-- Vídeo: [adicionar link do Drive ou YouTube]
